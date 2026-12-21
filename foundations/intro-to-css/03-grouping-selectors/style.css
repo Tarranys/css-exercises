@@ -4,3 +4,12 @@
     font-size: 28px;
     font-family: Helvetica, Times New Roman, Serif;
 }
+
+#black {
+    background-color: black;
+    color: white;
+}
+
+#yellow {
+    background-color: yellow;
+}
