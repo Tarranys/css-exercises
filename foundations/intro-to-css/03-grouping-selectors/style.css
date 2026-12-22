@@ -1,15 +1,15 @@
 /* Add CSS Styling */
 
-.font {
+.one, .two {
     font-size: 28px;
     font-family: Helvetica, Times New Roman, Serif;
 }
 
-#black {
+.one {
     background-color: black;
     color: white;
 }
 
-#yellow {
+.two {
     background-color: yellow;
 }
